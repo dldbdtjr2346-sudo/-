@@ -1,0 +1,37 @@
+# 예진아빠의 착한보험 — 검색·AI 크롤러 정책
+# 검색 노출과 AI 답변 인용을 목적으로 주요 검색·AI 크롤러를 모두 허용합니다.
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://dldbdtjr2346-sudo.github.io/-/sitemap.xml
